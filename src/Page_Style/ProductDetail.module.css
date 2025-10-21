@@ -1,0 +1,81 @@
+/* src/styles/ProductDetail.module.css */
+.detailPage {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  background-color: #f3f6f9;
+  min-height: 100vh;
+  font-family: sans-serif;
+  margin-top: 70px;
+}
+
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card h1 {
+  margin-bottom: 10px;
+  color: #1e5631;
+}
+
+.card p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.originalPrice {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 8px;
+}
+
+.salePrice {
+  color: #16c297;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 20px;
+  color: white;
+  background-color: #1e5631;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.backLink:hover {
+  background-color: #139b7c;
+}
+
+.notFound {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.image {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.urduDescription {
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+  direction: rtl;
+  text-align: right;
+  font-size: 18px;
+  line-height: 1.8;
+}

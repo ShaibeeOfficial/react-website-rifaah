@@ -1,0 +1,38 @@
+/* Hero Section */
+.hero {
+  background-color: #e6f4ea;
+  padding: 80px 20px 100px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 3rem);
+  color: #1e5631;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+  background-color: #1e5631;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  background-color: #144122;
+}

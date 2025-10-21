@@ -1,0 +1,68 @@
+/* Reset & Base Styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.5;
+  overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  text-align: center;
+
+  /* Added padding so content is not hidden behind fixed header/footer */
+  padding-top: 100px;    /* adjust to header height + some space */
+  padding-bottom: 70px;  /* adjust to footer height + some space */
+  min-height: 100vh;     /* full viewport height */
+  box-sizing: border-box;
+}
+
+/* Responsive Breakpoints */
+
+/* Small devices (phones, less than 480px) */
+@media (max-width: 479px) {
+  .companyName {
+    font-size: 1rem;
+  }
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+  .cards {
+    gap: 15px;
+  }
+  .card {
+    width: 90vw;
+    max-width: 280px;
+    padding: 20px;
+  }
+}
+
+/* Medium devices (tablets, 480px to 768px) */
+@media (max-width: 768px) {
+  .companyName {
+    font-size: 1.1rem;
+  }
+}
+
+/* Extra small tweak: hide company name on very small screens */
+@media (max-width: 360px) {
+  .companyName {
+    display: none;
+  }
+}

@@ -1,0 +1,59 @@
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.outOfStock {
+  background: #e74c3c;
+  color: white;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.category {
+  font-size: 0.9rem;
+  color: #888;
+  margin: 10px 0;
+}
+
+.prices {
+  margin-bottom: 10px;
+}
+
+.original {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 10px;
+}
+
+.sale {
+  color: #1e5631;
+  font-weight: bold;
+}
+
+.button {
+  background-color: #16c297;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
